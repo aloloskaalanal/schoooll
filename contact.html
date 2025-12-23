@@ -1,0 +1,100 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="Школа №8 Пересвет">
+    <title>Контакты - Школа №8</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+  <div class="container header__container">
+    <a href="index.html" class="header__logo">
+      <img src="img/logo.png" alt="Логотип школы" class="header__logo-image">
+      <span class="header__logo-text">Школа №8</span>
+    </a>
+
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link header__nav-link--active">Главная</a>
+      <a href="programs.html" class="header__nav-link">Программы</a>
+      <a href="contact.html" class="header__nav-link">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+    <main class="page-contact">
+        <section class="contact-hero">
+            <div class="container">
+                <h1 class="contact-hero__title">Контактная информация</h1>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-item__icon">📍</div>
+                        <h3 class="contact-item__title">Адрес</h3>
+                        <p class="contact-item__text">г. Пересвет, ул Мира 13</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon">📞</div>
+                        <h3 class="contact-item__title">Телефон</h3>
+                        <p class="contact-item__text">+7 (495) 123-45-67</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon">✉️</div>
+                        <h3 class="contact-item__title">Email</h3>
+                        <p class="contact-item__text">info@school1.ru</p>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item__icon">🕒</div>
+                        <h3 class="contact-item__title">Время работы</h3>
+                        <p class="contact-item__text">Пн-Сб: 08:00–17:30</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      <section class="map">
+    <iframe
+        src="https://yandex.ru/map-widget/v1/?um=constructor%3A9f3b2b9f5b4f3e0d3e1c6d5f0b1c4a7d9b2a3c4e5f6&source=constructor"
+        width="100%"
+        height="400"
+        frameborder="0">
+    </iframe>
+</section>
+
+        <section class="contact-form">
+            <div class="container">
+                <h2 class="contact-form__title">Напишите нам</h2>
+                <form class="contact-form__form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <input type="text" name="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-field">
+                            <input type="tel" name="phone" placeholder="Телефон" required>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <input type="email" name="email" placeholder="Email">
+                    </div>
+                    <div class="form-field">
+                        <textarea name="message" placeholder="Сообщение" rows="5" required></textarea>
+                    </div>
+                    <div class="form-field form-field--submit">
+                        <button type="submit" class="btn btn--primary">Отправить</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

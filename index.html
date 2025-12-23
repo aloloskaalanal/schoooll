@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Школа №8 Пересвет">
+    <title>Школа №8 - Главная</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<header class="header">
+  <div class="container header__container">
+    <a href="index.html" class="header__logo">
+      <img src="img/logo.png" alt="Логотип школы" class="header__logo-image">
+      <span class="header__logo-text">Школа №8</span>
+    </a>
+
+    <nav class="header__nav">
+      <a href="index.html" class="header__nav-link header__nav-link--active">Главная</a>
+      <a href="programs.html" class="header__nav-link">Программы</a>
+      <a href="contact.html" class="header__nav-link">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+
+    <!-- Главная страница -->
+    <main class="page-main">
+       <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/photo_2025-12-15_12-49-26.jpg" class="d-block w-100" alt="фото школы">
+    </div>
+    <div class="carousel-item">
+      <img src="img/photo_2025-12-15_12-49-37.jpg" class="d-block w-100" alt="у нас тут весело">
+    </div>
+    <div class="carousel-item">
+      <img src="img/FeFLKiIfEkHhWWWKvR6NnAFkXSJBDpjNG9dBsTdk.jpg" class="d-block w-100" alt="наши ребята">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+        <!-- Преимущества -->
+        <section class="advantages">
+            <div class="container">
+                <h2 class="advantages__title">Почему выбирают нашу школу</h2>
+                <div class="advantages__list">
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">📚</div>
+                        <h3 class="advantage-card__title">Высокий уровень</h3>
+                        <p class="advantage-card__text">100% выпускников поступают в вузы</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">👨‍🏫</div>
+                        <h3 class="advantage-card__title">Квалифицированные учителя</h3>
+                        <p class="advantage-card__text">Кандидаты и доктора наук</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-card__icon">🏆</div>
+                        <h3 class="advantage-card__title">Достижения учеников</h3>
+                        <p class="advantage-card__text">Лидеры олимпиад и конкурсов</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма записи -->
+        <section class="record-form">
+            <div class="container">
+                <div class="record-form__content">
+                    <h2 class="record-form__title">Запишитесь на экскурсию</h2>
+                    <form class="record-form__form" id="recordForm">
+                        <div class="form-field">
+                            <input type="text" name="name" placeholder="ФИО ребенка" required>
+                        </div>
+                        <div class="form-field">
+                            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="form-field">
+                            <input type="email" name="email" placeholder="Email родителя">
+                        </div>
+                        <div class="form-field form-field--submit">
+                            <button type="submit" class="btn btn--primary">Записаться</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
